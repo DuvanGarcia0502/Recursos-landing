@@ -1,0 +1,83 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  font-family: Arial, Helvetica, sans-serif;
+}
+.barra
+{
+  padding: 20px 0px;
+  background: #ffff;
+}
+.logo
+{
+  
+  align-items: center;
+  gap: 10px;
+  margin-left: 400px;
+}
+.logo img{
+  width: 40px;
+  position: relative;
+  float: left;
+}
+.logo h1
+{
+font-size: 18px;
+font-weight: bold;
+color: #333;
+line-height: 50px;
+}
+.menu
+{
+  position: absolute;
+  top: 30px;
+  right: 500px;
+}
+.menu a{
+  text-decoration: none;
+  color: #000;
+  margin: 0 15px;
+  font-size: 15px;
+}
+
+.menu .btn-signup
+{
+background: #3991df;
+padding: 8px 16px;
+border-radius: 8px;
+color: #ffffff;
+font-weight: bold;
+}
+
+.btn-started {
+  display: inline-block;
+  background-color: #2196f3;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.hero
+{
+  
+  align-items: center;
+  gap: 10px;
+  margin-top: 300px;
+  margin-left: 400px;
+}
+.btn-started:hover {
+  background-color: #2b88e4;
+}
+.person img
+{
+  position: absolute;
+  max-width: 26%;
+  height: auto;
+  margin-top:300px ;
+  right: 500px;
+}
